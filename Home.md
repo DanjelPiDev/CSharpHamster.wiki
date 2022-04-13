@@ -31,4 +31,26 @@ Zu beachten:
 * Nachdem Ihr alles eingestellt habt, müsst Ihr das Item im Manager hinzufügen, dazu mehr in "HamsterGameManager"
 
 Erläuterung zu den einzelnen Punkten:
-* Id
+| Name        | Datentyp           | Beschreibung  |
+| ------------- |:-------------:| :-----:|
+| **Id**      | int | Einzigartig für jedes Item. |
+| **Name**      | string      |   Dieser Name wird ingame dann so angezeigt. Falls man das Item auch auf dem Feld platzieren möchte, muss der Tilename diesem Namen entsprechen. |
+| **ItemImage** | sprite      |    Bild für das Item, wird mit diesem Sprite in der Welt und im Inventar dargestellt. Darf nicht null sein! |
+| **Description**  |   string             |     (Optional) Beschreibung was das Item macht.             |
+|  **Type**            |     enum           |     Equippable oder Usable             |
+|  **CanChangeHamsterValues**            |     bool           |      Kann dieses Item die Werte, wie Leben, Ausdauer beeinflussen?            |
+|  **HealValue**            |   int             |   Heile die Lebenspunkte des Hamsters um diese Anzahl |
+|  **DamageValue**           |   int             |   Schade die Lebenspunkte des Hamsters um diese Anzahl |
+|  **EnduranceHealValue**            |     int           |  Heile die Ausdauerpunkte des Hamsters um diese Anzahl|
+|  **EnduranceDamageValue**            |    int            |     Schade die Ausdauerpunkte des Hamsters um diese Anzahl              |  
+| **IsEquipment** | bool | Kann dieses Item ausgerüstet werden? (Falls Type=Consumable, wird dieser bool ignoriert!) |
+| **EquipType** | enum | None, Head, Hands, Foot, Extra 1, Extra 2 (Wo soll das Item ausgerüstet werden?) |
+| **BuyPrice** | int | Wie teuer ist dieses Item wenn man es kaufen möchte? |
+| **SellPrice** | int | Wie viel erhält man beim Verkauf von diesem Item? |
+| **StackAmount** | int | Wieviele Items können im Inventar aufeinandergestapelt werden. |
+| **SlotId** | int | NICHT EDITIEREN! Wird automatisch in Laufzeit bestimmt. |
+| **HasSpecialEffects** | bool | Besitzt das Item Special Effekte wie schneller laufen etc.? |
+| **MoveSpeed** | int | Beeinflusse die Schritte die der Hamster pro bewegung vor geht. |
+| **OnEquip()** | UnityEvent | Was soll passieren, wenn der Hamster dieses Item ausrüstet? |
+| **OnUnequip()** | UnityEvent | Was soll passieren, wenn der Hamster dieses Item ablegt? |
+| **OnUse()** | UnityEvent | Was soll passieren, wenn der Hamster dieses Item verwendet? (Consumable) |
