@@ -5,3 +5,4 @@
   - [[Items]]
   - [[Quests]]
   - [[Conditions]]
+  - [[HamsterGameManager]]
