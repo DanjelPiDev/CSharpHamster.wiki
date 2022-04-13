@@ -8,3 +8,4 @@ Verzeichnis:
 - [[Conditions]]
 - [[HamsterGameManager]]
 - [[PlayerControls]]
+- [[Territory]]
