@@ -2,7 +2,7 @@
 ***
 Weitere Themen zu Quests:
 - [[Conditions]]
-- [[Quest%20Events]]
+- [[Quest Events]]
 ***
 Um eine neue Quest zu erstellen, mache eine rechte Maustaste in Unity im Projekt Ordner (Standard Ordner für Quests: Asstes/Objects/Quests/"QuestName"/)
 * Rechte Maustaste --> Create --> HamsterGame --> Quest --> Quest
