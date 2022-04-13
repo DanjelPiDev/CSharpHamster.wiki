@@ -1,4 +1,8 @@
 # Items
+***
+Weitere Themen zu Items:
+- [[Item Events]]
+***
 Um ein neues Item zu erstellen, mache eine rechte Maustaste in Unity im Projekt Ordner (Standard Ordner für Items: Asstes/Objects/Items/)
 * Rechte Maustaste --> Create --> HamsterGame --> Items --> Item
 
