@@ -57,4 +57,4 @@ public class Aufgabe1 : MonoBehaviour
 }
 ```
 
-Die Bereiche mit ```/* Dein Code startet hier ... */``` und ```/* Dein Code endet hier ... */``` sind die Bereiche, indenen die Teilnehmer später ihre Lösungen schreiben sollten.
+Die Bereiche mit ```/* Dein Code startet hier ... */``` und ```/* Dein Code endet hier ... */``` sind die Bereiche, indenen die Teilnehmer*innen später ihre Lösungen schreiben sollten.
