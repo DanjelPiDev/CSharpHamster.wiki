@@ -17,4 +17,4 @@ Erläuterung zu den einzelnen Punkten:
 | **QuestDone**      | bool | Wenn die Bedingungen der Condition erfüllt wurden. |
 | **QuestFailed**      | bool| Wenn die Bedingungen der Condition nicht mehr erfüllt werden können. |
 
-Eine Quest funktioniert natürlich nicht ohne eine Abbruchbedingung, weiteres zu den Bedingungen im Kapitel Conditions
+Eine Quest funktioniert natürlich nicht ohne eine Abbruchbedingung, weiteres zu den Bedingungen im Kapitel [Conditions](Conditions)
