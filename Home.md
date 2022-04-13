@@ -1,7 +1,7 @@
 # GDC_CSharpHamster
 C#-Hamster für GDC
 
-
+***
 # Setup
 Um den C#-Hamster auf eurem PC zum laufen zu bekommen müsst Ihr zunächst das gesamte Projekt herunterladen. Anschließend alles entpacken, merkt euch auch den Ordner, wo Ihr es entpacken werdet.
 Jetzt müsst Ihr nur noch UnityHub starten.
@@ -17,7 +17,7 @@ Jetzt nur noch den "Open" Button oben rechts einmal anklicken und wählt den Ord
 Nach dem importieren kann es vorkommen das Unity euch eine Warnmeldung gibt, das Ihr eine andere Unity Version verwendet. Das ist nicht weiters schlimm, wählt einfach "Choose another Version", danach sollte alles von alleine gehen.
 
 Falls Ihr ein anderes Betriebssystem als Windows verwendet, könnte ein weiterer Warnhinweis auftauchen, der sagt das die Build Settings nicht auf euer Betriebssystem passt. Fahrt einfach hier nochmal fort und Unity erledigt den Rest von alleine
-
+***
 # Arbeiten mit der UnityEngine und dem C#-Hamster
 In diesem Abschnitt werde ich euch Step-by-Step erklären wie Ihr sachen wie Items, Quests, Quest Conditions erstellen könnt und auf was Ihr achten müsst.
 ## Items
@@ -32,5 +32,3 @@ Zu beachten:
 
 Erläuterung zu den einzelnen Punkten:
 * Id
-***
-s
