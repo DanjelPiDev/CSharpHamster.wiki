@@ -4,7 +4,6 @@ C#-Hamster für GDC
 
 # Verzeichnis
 
-- [[Home]]
 - [[Installation]]
 - [[Arbeiten mit der UnityEngine und dem C# Hamster]]
   - [[Hamster]]
