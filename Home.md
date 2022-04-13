@@ -1,4 +1,3 @@
-# GDC_CSharpHamster
+# GDC_CSharpHamster 
+![Hamster_Down](https://user-images.githubusercontent.com/103567242/163177176-4abee211-c507-4ec7-a977-45d5e20223d8.png)
 C#-Hamster für GDC
-
-![Hamster_Right](https://user-images.githubusercontent.com/103567242/163175593-7ad22b85-4c2b-4387-8fcc-3c7e84e919e7.png)
