@@ -19,4 +19,12 @@ Erläuterung zu den einzelnen Punkten:
 
 Eine Quest funktioniert natürlich nicht ohne eine Abbruchbedingung, weiteres zu den Bedingungen im Kapitel [Conditions](Conditions).
 
-Nachdem alles Erledigt wurde musst du die Quest noch dem Manager zuweisen. Dazu gehe in der Unity Engine in die Projekt Hierarchie
+Nachdem Du alles eingestellt hast, musst Du das Item noch in den Manager einfügen, klicke dazu in der Level Hierarchie (Links) einmal auf das GameObject "Manager".
+
+![Inspector_Manager](https://user-images.githubusercontent.com/103567242/163173331-612f348c-917a-403f-af0b-900e223f7eb3.png)
+
+Auf der rechten Seite müsstest Du dann runterscrollen, bis Du die Komponente "Quest Collection" findest.
+
+![Inspector_QuestCollection](https://user-images.githubusercontent.com/103567242/163186191-ea9fc8e3-f9e2-46a6-8558-eabc8cc34aad.png)
+
+Klicke hier auf das "+" zeichen und füge deine Quests hinzu. Du musst anschließend nichts mehr machen, bei Spielstart werden die Infos automatisch ausgelesen.
