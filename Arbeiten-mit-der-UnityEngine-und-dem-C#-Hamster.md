@@ -6,3 +6,4 @@ Verzeichnis:
 - [[Items]]
 - [[Quests]]
 - [[Conditions]]
+- [[HamsterGameManager]]
