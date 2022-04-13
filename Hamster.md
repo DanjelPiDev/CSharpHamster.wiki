@@ -67,6 +67,6 @@ Das Item muss sich im Inventar befinden, ansonsten wird ein Fehler geworfen und 
 | SetPosition(int x, int y)| Setze die aktuelle Position des Hamsters.|
 | SetColor(Hamster.HamsterColor)| Verändere die Fellfarbe des Hamsters |
 | SetGrainCount(int amount)| Verändere die Anzahl der Körner, die der Hamster besitzt. |
-| SetPlayerControls(bool b)| Aktiviere / Deaktiviere die Spielerkontrolle (Spieler kann Bewegungen etc. steuern. |
+| SetPlayerControls(bool playerControl, bool cameraSnap = false)| Aktiviere / Deaktiviere die Spielerkontrolle (Spieler kann Bewegungen etc. steuern). kameraSnap is default = false, wenn true, dann verfolgt die Kamera den Spieler (Bei multiplayer unerwünscht).|
 | SetEquipmentEffects(bool b)| Aktiviere / Deaktiviere die Effekte der Items. |
 | SetEnduranceConsumption(bool b)| Aktiviere / Deaktiviere den Ausdauerverbrauch. |
