@@ -4,7 +4,9 @@ In diesem Abschnitt werde ich dir Step-by-Step erklären wie Du sachen wie Items
 Verzeichnis:
 - [[Hamster]]
 - [[Items]]
+  - [[Item Events]]
 - [[Quests]]
+  - [[Quest Events]]
 - [[Conditions]]
 - [[HamsterGameManager]]
 - [[PlayerControls]]
