@@ -1,1 +1,1 @@
-Sidebar
+- [[2. Installation]]
