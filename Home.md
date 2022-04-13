@@ -1,4 +1,7 @@
 Welcome to the GDC_CSharpHamster wiki!
 
 
-\section{Test}
+# Setup
+To get the C#-Hamster running on your PC, just download the whole project. After that, simply unpack everything, remember the folder you unpacked this project. Now you have to start UnityHub.
+
+* If you don't have UnityHub already installed, go and see the installation instruction on there main page, also see: [https://unity.com/download](https://unity.com/download)
