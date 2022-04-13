@@ -7,3 +7,4 @@ Verzeichnis:
 - [[Quests]]
 - [[Conditions]]
 - [[HamsterGameManager]]
+- [[PlayerControls]]
