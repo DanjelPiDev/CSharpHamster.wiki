@@ -1,5 +1,5 @@
 # Arbeiten mit der UnityEngine und dem C# Hamster
-In diesem Abschnitt werde ich dir Step-by-Step erklären wie Du sachen wie Items, Quests, Quest Conditions erstellen kannst und auf was Du achten musst.
+In diesem Abschnitt wird dir Step-by-Step erklärt wie Du sachen wie Items, Quests, Quest Conditions erstellen kannst und auf was Du achten musst.
 
 Verzeichnis:
 - [[Hamster]]
