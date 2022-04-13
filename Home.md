@@ -16,3 +16,4 @@ C#-Hamster für GDC
   - [[HamsterGameManager]]
   - [[PlayerControls]]
   - [[Territory]]
+  - [[Day- and Night-Cycle]]
