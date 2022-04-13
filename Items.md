@@ -30,7 +30,7 @@ Erläuterung zu den einzelnen Punkten:
 | **SlotId** | int | NICHT EDITIEREN! Wird automatisch in Laufzeit bestimmt. |
 | **HasSpecialEffects** | bool | Besitzt das Item Special Effekte wie schneller laufen etc.? |
 | **MoveSpeed** | int | Beeinflusse die Schritte die der Hamster pro bewegung vor geht. |
-| **OnEquip()** | UnityEvent | Was soll passieren, wenn der Hamster dieses Item ausrüstet? |
+| **OnEquip()** | UnityEvent | Was soll passieren, wenn der Hamster dieses Item ausrüstet? Kaptiel [ItemEvents](Item Events) für weitere Events |
 | **OnUnequip()** | UnityEvent | Was soll passieren, wenn der Hamster dieses Item ablegt? |
 | **OnUse()** | UnityEvent | Was soll passieren, wenn der Hamster dieses Item verwendet? (Consumable) |
 
@@ -41,4 +41,5 @@ Nachdem Du alles eingestellt hast, musst Du das Item noch in den Manager einfüg
 Auf der rechten Seite müsstest Du dann runterscrollen, bis Du die Komponente "Item Collection" findest.
 
 ![Inspector_Manager_ItemCollection](https://user-images.githubusercontent.com/103567242/163173619-075883dc-703d-4627-8593-da282ee47ebb.png)
+
 Klicke hier auf das "+" zeichen und füge dein Item hinzu. Du musst anschließend nichts mehr machen, bei Spielstart sortiert das Script die Liste von alleine und list die Infos aus.
