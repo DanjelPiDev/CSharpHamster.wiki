@@ -6,3 +6,4 @@
   - [[Quests]]
   - [[Conditions]]
   - [[HamsterGameManager]]
+  - [[PlayerControls]]
