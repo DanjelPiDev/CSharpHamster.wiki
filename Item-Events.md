@@ -17,7 +17,7 @@ Klicke auf ein Item, anschließend musst Du dich entscheiden wann ein Event ausg
 
 ![Inspector_ItemEvents](https://user-images.githubusercontent.com/103567242/163213704-23bd2fb4-0abc-4d4f-ac93-595aa10c51f5.png)
 
-Klicke hierzu auf das '+' Zeichen um ein Event hinzuzufügen und auf das '-' um das ausgewähle Event zu entfernen.
+Klicke hierzu auf das '+' Zeichen um ein Event hinzuzufügen und auf das '-' um das ausgewählte Event zu entfernen.
 Nachdem du ein Event hinzugefügt hast müsste das bei dir ungefähr wie folgt aussehen:
 
 ![Inspector_AddEvent](https://user-images.githubusercontent.com/103567242/163214699-404b60bb-981b-4ccf-a3f1-0b81111e4d89.png)
