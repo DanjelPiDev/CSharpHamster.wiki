@@ -10,5 +10,6 @@ Verzeichnis:
 - [[Conditions]]
 - [[HamsterGameManager]]
 - [[PlayerControls]]
+  - [[Multiplayer (Lokal)]]
 - [[Territory]]
 - [[Day- and Night-Cycle]]
