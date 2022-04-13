@@ -26,3 +26,11 @@ Um ein neues Item zu erstellen, macht eine rechte Maustaste in Unity im Projekt 
 
 Der Standardname des Items ist "New Item", ändert diesen nach belieben. Klickt anschließend auf die neu erstellte Datei, im Inspector solltet Ihr dann folgendes sehen: 
 ![ItemInspector](https://user-images.githubusercontent.com/103567242/163169299-c046baf7-2a35-488b-99ad-867716cf10f9.png)
+Zu beachten:
+* Jede Id muss einzigartig sein, also aufpassen das Ihr keine doppelten Id's vergebt
+* Nachdem Ihr alles eingestellt habt, müsst Ihr das Item im Manager hinzufügen, dazu mehr in "HamsterGameManager"
+
+Erläuterung zu den einzelnen Punkten:
+* Id
+***
+s
