@@ -17,3 +17,12 @@ Jetzt nur noch den "Open" Button oben rechts einmal anklicken und wählt den Ord
 Nach dem importieren kann es vorkommen das Unity euch eine Warnmeldung gibt, das Ihr eine andere Unity Version verwendet. Das ist nicht weiters schlimm, wählt einfach "Choose another Version", danach sollte alles von alleine gehen.
 
 Falls Ihr ein anderes Betriebssystem als Windows verwendet, könnte ein weiterer Warnhinweis auftauchen, der sagt das die Build Settings nicht auf euer Betriebssystem passt. Fahrt einfach hier nochmal fort und Unity erledigt den Rest von alleine
+
+# Arbeiten mit der UnityEngine und dem C#-Hamster
+In diesem Abschnitt werde ich euch Step-by-Step erklären wie Ihr sachen wie Items, Quests, Quest Conditions erstellen könnt und auf was Ihr achten müsst.
+## Items
+Um ein neues Item zu erstellen, macht eine rechte Maustaste in Unity im Projekt Ordner (Standard Ordner für Items: Asstes/Objects/Items/)
+* Rechte Maustaste --> Create --> HamsterGame --> Items --> Item
+
+Der Standardname des Items ist "New Item", ändert diesen nach belieben. Klickt anschließend auf die neu erstellte Datei, im Inspector solltet Ihr dann folgendes sehen: 
+![Inspector für das neue Item](https://drive.google.com/uc?export=view&id=1Mpy3IJYTzyuX5tC1CxmfD0DI9op8ZqCb)
