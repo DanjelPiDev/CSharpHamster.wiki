@@ -19,7 +19,7 @@ Nach dem importieren kann es vorkommen das Unity dir eine Warnmeldung gibt, das 
 Falls Du ein anderes Betriebssystem als Windows verwendest, könnte ein weiterer Warnhinweis auftauchen, der sagt das die Build Settings nicht auf deinem Betriebssystem passt. Das ist auch nicht schlimm, Unity dürfte alles alleine Regeln.
 ***
 # Arbeiten mit der UnityEngine und dem C#-Hamster
-In diesem Abschnitt werde ich die Step-by-Step erklären wie Du sachen wie Items, Quests, Quest Conditions erstellen kannst und auf was Du achten musst.
+In diesem Abschnitt werde ich dir Step-by-Step erklären wie Du sachen wie Items, Quests, Quest Conditions erstellen kannst und auf was Du achten musst.
 ## Items
 Um ein neues Item zu erstellen, mache eine rechte Maustaste in Unity im Projekt Ordner (Standard Ordner für Items: Asstes/Objects/Items/)
 * Rechte Maustaste --> Create --> HamsterGame --> Items --> Item
