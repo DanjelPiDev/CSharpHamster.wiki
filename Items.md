@@ -30,9 +30,9 @@ Erläuterung zu den einzelnen Punkten:
 | **SlotId** | int | NICHT EDITIEREN! Wird automatisch in Laufzeit bestimmt. |
 | **HasSpecialEffects** | bool | Besitzt das Item Special Effekte wie schneller laufen etc.? |
 | **MoveSpeed** | int | Beeinflusse die Schritte die der Hamster pro bewegung vor geht. |
-| **OnEquip()** | UnityEvent | Was soll passieren, wenn der Hamster dieses Item ausrüstet? Kaptiel [ItemEvents](Item Events) für weitere Events |
-| **OnUnequip()** | UnityEvent | Was soll passieren, wenn der Hamster dieses Item ablegt? |
-| **OnUse()** | UnityEvent | Was soll passieren, wenn der Hamster dieses Item verwendet? (Consumable) |
+| **OnEquip()** | UnityEvent | Was soll passieren, wenn der Hamster dieses Item ausrüstet? Kaptiel [ItemEvents](ItemEvents) für weitere Infos zu Events |
+| **OnUnequip()** | UnityEvent | Was soll passieren, wenn der Hamster dieses Item ablegt? Kaptiel [ItemEvents](ItemEvents) für weitere Infos zu Events |
+| **OnUse()** | UnityEvent | Was soll passieren, wenn der Hamster dieses Item verwendet? (Consumable) Kaptiel [ItemEvents](ItemEvents) für weitere Infos zu Events |
 
 Nachdem Du alles eingestellt hast, musst Du das Item noch in den Manager einfügen, klicke dazu in der Level Hierarchie (Links) einmal auf das GameObject "Manager".
 
