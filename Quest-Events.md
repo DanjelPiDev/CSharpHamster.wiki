@@ -19,7 +19,7 @@ Klicke auf eine Quest, anschließend musst Du dich entscheiden wann ein Event au
 ![Inspector_QuestEvents](https://user-images.githubusercontent.com/103567242/163219658-704666ea-0c27-4223-ab4b-060c819bb8be.png)
 
 
-Klicke hierzu auf das '+' Zeichen um ein Event hinzuzufügen und auf das '-' um das ausgewähle Event zu entfernen.
+Klicke hierzu auf das '+' Zeichen um ein Event hinzuzufügen und auf das '-' um das ausgewählte Event zu entfernen.
 Nachdem du ein Event hinzugefügt hast müsste das bei dir ungefähr wie folgt aussehen:
 
 ![Inspector_AddEvent](https://user-images.githubusercontent.com/103567242/163214699-404b60bb-981b-4ccf-a3f1-0b81111e4d89.png)
