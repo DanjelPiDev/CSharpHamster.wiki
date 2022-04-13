@@ -1,5 +1,6 @@
 
-![keyboard_Arrows](https://user-images.githubusercontent.com/103567242/163224647-ba2b325c-f3f9-4db4-877e-abb2afa610ad.png)
+![keyboard_Arrows](https://user-images.githubusercontent.com/103567242/163224759-8b8de985-ca0a-4e3b-8685-fc431fbf5a90.png)
+
 
 
 # PlayerControls
