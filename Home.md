@@ -12,3 +12,4 @@ C#-Hamster für GDC
   - [[Quests]]
   - [[Conditions]]
   - [[HamsterGameManager]]
+  - [[PlayerControls]]
