@@ -7,3 +7,4 @@
   - [[Conditions]]
   - [[HamsterGameManager]]
   - [[PlayerControls]]
+  - [[Territory]]
