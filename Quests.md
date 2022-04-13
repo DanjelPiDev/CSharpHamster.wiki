@@ -18,3 +18,5 @@ Erläuterung zu den einzelnen Punkten:
 | **QuestFailed**      | bool| Wenn die Bedingungen der Condition nicht mehr erfüllt werden können. |
 
 Eine Quest funktioniert natürlich nicht ohne eine Abbruchbedingung, weiteres zu den Bedingungen im Kapitel [Conditions](Conditions).
+
+Nachdem alles Erledigt wurde musst du die Quest noch dem Manager zuweisen. Dazu gehe in der Unity Engine in die Projekt Hierarchie
