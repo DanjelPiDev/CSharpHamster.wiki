@@ -4,6 +4,7 @@
   - [[Hamster]]
   - [[Items]]
   - [[Quests]]
+    - [[Quest Events]]
   - [[Conditions]]
   - [[HamsterGameManager]]
   - [[PlayerControls]]
