@@ -10,3 +10,4 @@
   - [[HamsterGameManager]]
   - [[PlayerControls]]
   - [[Territory]]
+  - [[Day- and Night-Cycle]]
