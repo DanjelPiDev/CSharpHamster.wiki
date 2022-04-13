@@ -22,3 +22,5 @@ Erläuterung zu den einzelnen Punkten:
 | **OnAddGrain()**      | UnityEvent | Was soll beim aufheben eines Korns passieren? |
 | **OnRemoveGrain()**      | UnityEvent | Was soll beim ablegen eines Korns passieren? |
 | **OnMove()**      | UnityEvent | Was soll bei einer Bewegung passieren? |
+
+Nachdem Du alles nach deinen wünschen eingestellt hast, kannst du die Condition der Quest zuweisen, wie im Kapitel [Quests](Quests) beschrieben.
