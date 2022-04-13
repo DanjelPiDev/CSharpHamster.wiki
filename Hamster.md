@@ -54,4 +54,14 @@ Das Item muss sich im Inventar befinden, ansonsten wird ein Fehler geworfen und 
 ### Setter Methoden
 | Methode        | Beschreibung |
 | ------------- |:-------------|
-| | |
+| SetName(string name)| Setze den Namen des Hamsters. |
+| SetX(int x)| Setze die aktuelle x-Koordinate des Hamsters. |
+| SetColumn(int x)| Setze die aktuelle x-Koordinate des Hamsters. |
+| SetY(int y)| Setze die aktuelle y-Koordinate des Hamsters |
+| SetRow(int y)| Setze die akutelle y-Koordinate des Hamsters.|
+| SetPosition(int x, int y)| Setze die aktuelle Position des Hamsters.|
+| SetColor(Hamster.HamsterColor)| Verändere die Fellfarbe des Hamsters |
+| SetGrainCount(int amount)| Verändere die Anzahl der Körner, die der Hamster besitzt. |
+| SetPlayerControls(bool b)| Aktiviere / Deaktiviere die Spielerkontrolle (Spieler kann Bewegungen etc. steuern. |
+| SetEquipmentEffects(bool b)| Aktiviere / Deaktiviere die Effekte der Items. |
+| SetEnduranceConsumption(bool b)| Aktiviere / Deaktiviere den Ausdauerverbrauch. |
