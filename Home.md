@@ -1,5 +1,3 @@
-![ItemInspector](https://user-images.githubusercontent.com/103567242/163169299-c046baf7-2a35-488b-99ad-867716cf10f9.png)
-![UnityHub_Empty](https://user-images.githubusercontent.com/103567242/163169324-e12be060-1858-4150-a649-496e57e1288e.png)
 # GDC_CSharpHamster
 C#-Hamster für GDC
 
@@ -12,7 +10,7 @@ Jetzt müsst Ihr nur noch UnityHub starten.
 
 ## Importiere das Projekt
 Nachdem Ihr UnityHub installiert habt, könnt Ihr UnityHub starten. Es sollte ungefähr so aussehen:
-![UnityHub](https://drive.google.com/uc?export=view&id=1VSR71zn3Suo9ihXuKVvc4_hnSVyh5fy5)
+![UnityHub_Empty](https://user-images.githubusercontent.com/103567242/163169324-e12be060-1858-4150-a649-496e57e1288e.png)
 
 Jetzt nur noch den "Open" Button oben rechts einmal anklicken und wählt den Ordner aus, was Ihr nach dem entpacken vorhin erhalten habt.
 ### Version
@@ -27,4 +25,4 @@ Um ein neues Item zu erstellen, macht eine rechte Maustaste in Unity im Projekt 
 * Rechte Maustaste --> Create --> HamsterGame --> Items --> Item
 
 Der Standardname des Items ist "New Item", ändert diesen nach belieben. Klickt anschließend auf die neu erstellte Datei, im Inspector solltet Ihr dann folgendes sehen: 
-![Inspector für das neue Item](https://drive.google.com/uc?export=view&id=1Mpy3IJYTzyuX5tC1CxmfD0DI9op8ZqCb)
+![ItemInspector](https://user-images.githubusercontent.com/103567242/163169299-c046baf7-2a35-488b-99ad-867716cf10f9.png)
