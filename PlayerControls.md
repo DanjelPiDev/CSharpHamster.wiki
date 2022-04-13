@@ -1,5 +1,5 @@
 # PlayerControls
 ***
 Weitere Themen zu PlayerControls:
-- [[Multiplayer (lokal)]]
+- [[Multiplayer (Lokal)]]
 ***
