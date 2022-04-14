@@ -7,7 +7,7 @@ Beispiel:
 ```csharp
 public void NewItemEvent(Item item)
 { 
-      ... 
+    // Item event...
 }
 ```
 
