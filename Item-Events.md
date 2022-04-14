@@ -4,7 +4,12 @@ Item Events können im Script "ItemEvents" hinzugefügt werden.
 
 Beispiel:
 
-`public void NewItemEvent(Item item) { ... }`
+```csharp
+public void NewItemEvent(Item item)
+{ 
+      ... 
+}
+```
 
 Die Item Events befinden sich im GameObject "ItemEvents":
 
