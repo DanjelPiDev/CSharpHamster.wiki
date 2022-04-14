@@ -22,3 +22,5 @@ Anschließend scrolle runter bis du die PlayerControls Kompenente gefunden hast:
 | Multiplayer| bool | Aktiviere den Multiplayer. Es wird trotzdem überprüft ob 2 Spieler die Kontrolle besitzen, andernfalls wird dieser Wert wieder auf ```false``` gesetzt |
 | Tastenzuweisungen| KeyCode | Fall (Multiplayer = false): Zweite Taste ist eine Alternativbelegung. |
 | | | Fall (Multiplayer = true): Zweite Taste ist die Steuerung für den zweiten Spieler. |
+
+Weitere Infos zum Multiplayer findest du [hier](Multiplayer).
