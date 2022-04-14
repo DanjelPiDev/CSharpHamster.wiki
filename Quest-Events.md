@@ -4,7 +4,12 @@ Quest Events können im Script "QuestEvents" hinzugefügt werden.
 
 Beispiel:
 
-`public void NewQuestEvent(Quest quest) { ... }`
+```csharp
+public void NewQuestEvent(Quest quest)
+{ 
+     // Quest event... 
+}
+```
 
 Die Quest Events befinden sich im GameObject "QuestEvents":
 
