@@ -16,3 +16,9 @@ Anschließend scrolle runter bis du die PlayerControls Kompenente gefunden hast:
 
 ![Inspector_PlayerControls](https://user-images.githubusercontent.com/103567242/163339890-9f43feb0-4792-4ac0-9aa0-3a33a75a8f08.png)
 
+
+| Variable        | Datentyp | Beschreibung |
+| -------------|------------- |:-------------|
+| Multiplayer| bool | Aktiviere den Multiplayer. Es wird trotzdem überprüft ob 2 Spieler die Kontrolle besitzen, andernfalls wird dieser Wert wieder auf ```false``` gesetzt |
+| Tastenzuweisungen| KeyCode | Fall (Multiplayer = false): Zweite Taste ist eine Alternativbelegung. |
+| | | Fall (Multiplayer = true): Zweite Taste ist die Steuerung für den zweiten Spieler. |
