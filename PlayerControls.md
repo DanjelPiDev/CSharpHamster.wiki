@@ -24,4 +24,4 @@ Anschließend scrolle im Inespector auf der rechten Seite runter bis du die Play
 | Tastenzuweisungen| KeyCode | Fall (Multiplayer = ```false```): Zweite Taste ist eine Alternativbelegung. |
 | | | Fall (Multiplayer = ```true```): Zweite Taste ist die Steuerung für den zweiten Spieler. |
 
-Weitere Infos zum Multiplayer findest du [hier](Multiplayer (Lokal)).
+Weitere Infos zum Multiplayer findest du [hier](Multiplayer%20(Lokal)).
