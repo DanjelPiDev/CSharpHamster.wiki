@@ -9,7 +9,7 @@
 # Verzeichnis
 
 - [[Installation von Unity]]
-- [[Die Unity-Engine und dem C# Hamster]]
+- [[Die Unity-Engine und der C# Hamster]]
   - [[Hamster]]
   - [[Items]]
     - [[Item Events]]
