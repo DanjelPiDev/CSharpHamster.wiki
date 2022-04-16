@@ -6,6 +6,9 @@ Wir werden für diesen Kurs nur drei verschiedene Fenster brauchen und ein tool 
 * Project (Alle Assets: Materials, Scripts, Texuren usw...)
 * Tile Palette (Zeichnen der Welt)
 
+![UnityEditor](https://user-images.githubusercontent.com/103567242/163669249-fe1c361b-f331-4ce1-b3c6-0ccead9de9f7.png)
+
+
 Die Hierarchy und das Project Fenster sind schon von beginn an offen:
 
 ## Hierarchy
