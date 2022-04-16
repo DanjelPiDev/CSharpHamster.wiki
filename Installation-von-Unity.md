@@ -8,6 +8,7 @@ Du kannst dieses Repository natürlich auch Klonen.
 Jetzt musst Du nur noch UnityHub starten.
 
 * Falls Du UnityHub noch nicht installiert hast, gehe auf folgende Seite (Wähle dein OS): [https://unity.com/download](https://unity.com/download)
+** Hinweis: Falls du nicht mit Visual Studio arbeiten willst, musst Du das Häkchen bei der Installation von Visual Studio entfernen.
 
 Installiere anschließend die Unity Version 2020. Falls es noch nicht von alleine passiert ist.
 
