@@ -11,6 +11,7 @@
 - [[Installation von Unity]]
 - [[Die Unity-Engine und der C# Hamster]]
   - [[Unity-Engine]]
+    - [[Settings]]
   - [[Hamster]]
   - [[Items]]
     - [[Item Events]]
