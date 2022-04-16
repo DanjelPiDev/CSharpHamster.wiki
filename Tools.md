@@ -33,5 +33,5 @@ Falls Du Boden hinzufügen möchtest musst du bei "Active Tilemap" --> "Floor" a
 
 ![TilePalette_Tilemap](https://user-images.githubusercontent.com/103567242/163669164-b898957b-c331-4f81-a454-c3a60fe00a19.png)
 
-Das selbe gilt dann für "Items" und für "Wall".
+Das selbe gilt dann auch für "Items" und für "Wall".
 
