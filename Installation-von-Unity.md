@@ -12,6 +12,12 @@ Jetzt musst Du nur noch UnityHub starten.
 
 Installiere anschließend die Unity Version 2020. Falls es noch nicht von alleine passiert ist.
 
+## Konto erstellen
+Falls noch nicht geta, solltest du ein Konto bei Unity erstellen. Das ist Kostenlos!
+Wenn Du dich im UnityHub einloggst, wirst du im Browser weitergeleitet und musst dich dann dort anmelden. Es kann danach sein, das der Browser dich um erlaubnis fragt den UnityHub auszuführen. Bestätige das, damit bist du dann auch im UnityHub angemeldet.
+
+Im normalfalls solltest du dann auch eine "Personal Lizenz" erhalten, aber falls alles funktioniert ohne diese Lizenz, wirst Du sie auch nicht brauchen.
+
 ## Importiere das Projekt
 Nachdem Du UnityHub installiert hast, kannst Du UnityHub starten. Es sollte ungefähr so aussehen:
 
