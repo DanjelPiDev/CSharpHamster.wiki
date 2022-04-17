@@ -16,4 +16,4 @@ Verzeichnis:
   - [[Multiplayer (Lokal)]]
 - [[Territory]]
 - [[Day- and Night-Cycle]]
-- [[Aufgaben "Script" Blueprint]]
+- [[Lesson "Script" Blueprint]]
