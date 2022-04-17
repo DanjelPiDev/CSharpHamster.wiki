@@ -62,6 +62,6 @@ The item has to be in the inventory, otherwise, an error will be thrown, and the
 | SetPosition(int x, int y)| Set the position of this hamster.|
 | SetColor(Hamster.HamsterColor)| Change the coat color of this hamsters |
 | SetGrainCount(int amount)| Change the current grain count, which the hamster owns. |
-| SetPlayerControls(bool playerControl, bool cameraSnap = false)| Activate/Deactivate player controls (Player can move around by pressing buttons). kameraSnap is default ```false```, if ```true```, main camera is going to follow the hamster (Not compatible with multiplayer).|
+| SetPlayerControls(bool playerControl, bool cameraSnap = false)| Activate/Deactivate player controls (Player can move around by pressing buttons). cameraSnap is default ```false```, if ```true```, main camera is going to follow the hamster (Not compatible with multiplayer).|
 | SetEquipmentEffects(bool b)| Activate/Deactivate the item effects. |
 | SetEnduranceConsumption(bool b)| Activate/Deactivate the endurance consumption. |
