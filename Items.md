@@ -3,16 +3,24 @@
 More topics about Items:
 - [[Item Events]]
 ***
-Um ein neues Item zu erstellen, mache eine rechte Maustaste in Unity im Projekt Ordner (Standard Ordner für Items: Asstes/Objects/Items/)
-* Rechte Maustaste --> Create --> HamsterGame --> Items --> Item
+To create a new Item, simply perfom a right mouse button click in the project view in Unity-Engine. Default folder for all items is: 
 
-Der Standardname des Items ist "new Item", ändere diesen nach belieben. Klicke anschließend auf die neu erstellte Datei. Im Inspector solltest Du dann folgendes sehen: 
+```
+Asstes/Objects/Items/
+```
+
+In the menu go to:
+
+* Right Mouse button --> Create --> HamsterGame --> Items --> Item
+
+The default name for a newly created item is "new Item", change this name to whateever name you want. Subsequently click on the new created item file, as a result the inspector should look like this:
 
 ![ItemInspector](https://user-images.githubusercontent.com/103567242/163169299-c046baf7-2a35-488b-99ad-867716cf10f9.png)
 
-Zu beachten:
-* Jede Id muss einzigartig sein, also aufpassen das Du keine doppelten Id's vergibst
-* Nachdem Du  alles eingestellt hast, musst Du das Item im Manager hinzufügen, dazu später mehr.
+
+To note:
+* Every Id is unique, keep this in mind if you want to change it.
+* After change everything, you have to add the new item to the "Item Collection" which is located in the Manager gameobject.
 
 Erläuterung zu den einzelnen Punkten:
 | Name        | Datentyp           | Beschreibung  |
