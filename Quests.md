@@ -15,7 +15,7 @@ In the menu go to:
 * Right Mouse button --> Create --> HamsterGame --> Quest --> Quest
 
 
-Nachdem Du die Datei erstellt hast, kannst du ihr noch einen Namen geben, default name ist "new Quest". Klicke anschließend auf die neu erstellte Datei. Du solltest nun im Inspector sowas sehen:
+The default name for a newly created item is "new Quest", change this name to whatever name you want. Subsequently, click on the newly created quest file, as a result, the inspector should look like this:
 
 ![Inspector_Quest](https://user-images.githubusercontent.com/103567242/163179548-ebd1e958-9f14-4638-890b-a3b660bd95ef.png)
 
