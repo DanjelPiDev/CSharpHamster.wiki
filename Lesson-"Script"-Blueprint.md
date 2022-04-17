@@ -1,6 +1,6 @@
 # Lesson "Script" Blueprint
 
-Alle Aufgaben Scripts sollten gleich aufgebaut sein:
+For all lessons, the script should look like this:
 
 ```csharp
 using System.Collections;
