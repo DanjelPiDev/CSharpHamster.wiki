@@ -41,7 +41,7 @@ Erläuterung zu den einzelnen Punkten:
 | **StackAmount** | int | How many items can be stacked in one slot? |
 | **SlotId** | int | Don't edit this value! On runtime, this value is going to be changed. |
 | **HasSpecialEffects** | bool | Does this item owns some special effects? |
-| **MoveSpeed** | int | Influence the steps the hamster can to for one move command. |
+| **MoveSpeed** | int | Influence the steps the hamster can do for one move command. |
 | **OnEquip()** | UnityEvent | What should happen, if the hamster is equipped with this item? Also, see [Item Events](Item%20Events) for more information about events |
 | **OnUnequip()** | UnityEvent | What should happen, if the hamster is no longer wearing this item? Also, see [Item Events](Item%20Events) for more information about events |
 | **OnUse()** | UnityEvent | What should happen, if the hamster uses this item? (Consumable) Also, see [Item Events](Item%20Events) for more information about events |
