@@ -1,6 +1,6 @@
 # Quests
 ***
-Weitere Themen zu Quests:
+More topics about Quests:
 - [[Conditions]]
 - [[Quest Events]]
 ***
