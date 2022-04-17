@@ -1,5 +1,5 @@
 - [[Home]]
-- [[Installation von Unity]]
+- [[Installation]]
 - [[Die Unity-Engine und der C# Hamster]]
   - [[Unity-Engine]]
     - [[Settings]]
