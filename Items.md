@@ -1,6 +1,6 @@
 # Items
 ***
-Weitere Themen zu Items:
+More topics about Items:
 - [[Item Events]]
 ***
 Um ein neues Item zu erstellen, mache eine rechte Maustaste in Unity im Projekt Ordner (Standard Ordner für Items: Asstes/Objects/Items/)
