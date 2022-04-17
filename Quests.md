@@ -19,15 +19,15 @@ The default name for a newly created item is "new Quest", change this name to wh
 
 ![Inspector_Quest](https://user-images.githubusercontent.com/103567242/163179548-ebd1e958-9f14-4638-890b-a3b660bd95ef.png)
 
-Erläuterung zu den einzelnen Punkten:
-| Name        | Datentyp           | Beschreibung  |
+Explanation of the properties:
+| Name        | Datatype           | Description |
 | ------------- |:-------------:| :-----:|
-| **QuestName**      | string | Name der Quest. |
-| **QuestDescription**      | string | Beschreibung der Quest, wird dann später im Questlog dargestellt. |
-| **StageDescription**      | string | Beschreibung der Queststage, wird dann später im QuestStagelog dargestellt. (Main Screen) |
-| **Condition**      | Condition | Welche Bedingungen besitzt die Quest? |
-| **QuestDone**      | bool | Wenn die Bedingungen der Condition erfüllt wurden. |
-| **QuestFailed**      | bool| Wenn die Bedingungen der Condition nicht mehr erfüllt werden können. |
+| **QuestName**      | string | Name of the Quest. |
+| **QuestDescription**      | string | Description of the quest gets displayed in questlog (Questlog not implemented yet). |
+| **StageDescription**      | string | Description of the current queststage, gets displayed in the questlog (Main Screen). |
+| **Condition**      | Condition | What conditions does this quest has? |
+| **QuestDone**      | bool | If the conditions are fullfilled. |
+| **QuestFailed**      | bool| If it is no longer possible to fullfill the condition. |
 
 Eine Quest funktioniert natürlich nicht ohne eine Abbruchbedingung, weiteres zu den Bedingungen im Kapitel [Conditions](Conditions).
 
