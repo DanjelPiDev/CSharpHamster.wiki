@@ -9,7 +9,7 @@ using UnityEngine;
 
 public class Lesson1 : MonoBehaviour
 {
-    #region Variablen defintion
+    #region Variables defintion
     public ItemCollection itemCollection;
     private WaitForSeconds wait;
     #endregion
@@ -27,7 +27,7 @@ public class Lesson1 : MonoBehaviour
 
     private IEnumerator HamsterBewegung()
     {
-        #region Variablen defintion
+        #region Variables defintion
         wait = new WaitForSeconds(HamsterGameManager.hamsterGameSpeed);
         yield return new WaitForSeconds(1.5f);
 
@@ -42,7 +42,7 @@ public class Lesson1 : MonoBehaviour
     }
 
 
-    #region Methoden
+    #region Methods
     private void Start()
     {
         base.StartCoroutine(HamsterBewegung());
