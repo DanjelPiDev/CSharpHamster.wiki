@@ -20,13 +20,12 @@ The default name for a newly created item is "new Item", change this name to wha
 
 To note:
 * Every Id is unique, keep this in mind if you want to change it.
-* After change everything, you have to add the new item to the "Item Collection" which is located in the Manager gameobject.
 
 Erläuterung zu den einzelnen Punkten:
 | Name        | Datentyp           | Beschreibung  |
 | ------------- |:-------------:| :-----:|
-| **Id**      | int | Einzigartig für jedes Item. |
-| **Name**      | string      |   Dieser Name wird ingame dann so angezeigt. Falls man das Item auch auf dem Feld platzieren möchte, muss der Tilename diesem Namen entsprechen. |
+| **Id**      | int | Unique for each Item. |
+| **Name**      | string      |   This name is going to appear ingame. If you want to place this item in the world (Via the "Tile Palette"), you have to name the Tile like this string. |
 | **ItemImage** | sprite      |    Bild für das Item, wird mit diesem Sprite in der Welt und im Inventar dargestellt. Darf nicht null sein! |
 | **Description**  |   string             |     (Optional) Beschreibung was das Item macht.             |
 |  **Type**            |     enum           |     Equippable oder Usable             |
