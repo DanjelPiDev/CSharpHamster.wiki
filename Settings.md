@@ -2,19 +2,20 @@
 
 ## Scripting Editor Einstellen
 
-Im Unity Editor, gehe in den Menüleisten oben auf:
+In the Unity-Editor go to the menu bar at the top of the Engine and select:
 
 Edit --> Preferences...
 
-Wähle dort dann "External Tools" aus.
+Once opened select the option “External Tools”.
 
 ![ExternelTools](https://user-images.githubusercontent.com/103567242/163668778-854386f8-2681-4fe2-b76a-40a2ae83c539.png)
 
-Von hier aus solltest Du dann im rechten Fenster "External Script Editor" sehen können (Bei mir ist dort bereits Visual Studio Community 2022 ausgewählt). Klicke rechts davon auf die Auswahl und wähle ein Scripteditor deiner Wahl aus. Falls der Editor nicht in der Liste erscheinen sollte, kannst Du auch auf "Browse..." klicken, suche dann dort nach der .exe.
-Liste der Editoren:
+From there, you should see some more information on the right side of this window, there should also be an option called “External Script Editor” (In my picture, you can see I already selected the Visual Studio Community 2020 version). To select something just make a left mouse click und the arrow right and select an editor of your choice. If you can’t see the editor you want to use, just press the “Browse…” field and search on your computer the .exe file of your editor.
+You can use editors like:
 
 * Visual Studio
 * Visual Code
 * IntelliJ
 * Notepad++
-* usw.
+
+But you can also use some other editors not listed here.
