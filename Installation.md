@@ -3,28 +3,30 @@
 
 
 # Setup
-Um den C#-Hamster auf deinem PC zum laufen zu bekommen musst Du zunächst das gesamte Projekt herunterladen. Anschließend alles entpacken, merke dir auch den Ordner wo Du es entpacken hast.
-Du kannst dieses Repository natürlich auch Klonen.
-Jetzt musst Du nur noch UnityHub starten.
+To get the C#-Hamster running on your PC, you do have to download or clone this project.
+If you downloaded the master branch you have to unpack everything and remember the location!
 
-* Falls Du UnityHub noch nicht installiert hast, gehe auf folgende Seite (Wähle dein OS): [https://unity.com/download](https://unity.com/download)
-  * Hinweis: Falls du nicht mit Visual Studio arbeiten willst, musst Du das Häkchen bei der Installation von Visual Studio entfernen.
+Now you must start the UnityHub.
 
-Installiere anschließend die Unity Version 2020. Falls es noch nicht von alleine passiert ist.
+* If you don't have UnityHub installed, go to the following page (Choose your OS): [https://unity.com/download](https://unity.com/download)
 
-## Konto erstellen
-Falls noch nicht getan, solltest du ein Konto bei Unity erstellen. Das ist Kostenlos!
-Wenn Du dich im UnityHub einloggst, wirst du zum Browser weitergeleitet und musst dich dann dort anmelden. Es kann danach sein, das der Browser dich um Erlaubnis fragt die UnityHub.exe auszuführen zu dürfen. Bestätige das, damit bist du dann auch im UnityHub angemeldet.
+After you installed UnityHub download the Unity Engine Version 2020 LTS.
 
-Im normalfalls solltest du dann auch eine "Personal Lizenz" erhalten, aber falls alles funktioniert ohne diese Lizenz, wirst Du sie auch nicht brauchen.
-
-## Importiere das Projekt
-Nachdem Du UnityHub installiert hast, kannst Du UnityHub starten. Es sollte ungefähr so aussehen:
+## Import the project
+After you did all the steps above, the UnityHub should look like this:
 
 ![UnityHub_Empty](https://user-images.githubusercontent.com/103567242/163169324-e12be060-1858-4150-a649-496e57e1288e.png)
 
-Jetzt nur noch den "Open" Button oben rechts einmal anklicken und wähle den Ordner aus, den Du nach dem entpacken vorhin erhalten hast.
+Now you must press the "Open" button on the upper right corner. Select the folder you cloned or unpacked.
 ### Version
-Nach dem importieren kann es vorkommen das Unity dir eine Warnmeldung gibt, das Du eine andere Unity Version verwendest. Das ist nicht weiters schlimm, wähle einfach "Choose another Version", danach sollte alles von alleine gehen.
+After you imported the project, it can happen that Unity is telling you that this project was edited with a different Version, just press "Choose another Editor version", then a window will open showing all your installed Editor versions, choose the one you will work with and press the button saying "Open with xyz" (xyz stands for your version you choose), and you're good to go.
 
-Falls Du ein anderes Betriebssystem als Windows verwendest, könnte ein weiterer Warnhinweis auftauchen, der sagt das die Build Settings nicht auf deinem Betriebssystem passt. Das ist auch nicht schlimm, Unity dürfte alles alleine Regeln.
+![EditorVersion](https://user-images.githubusercontent.com/103567242/163705618-f288a691-63a0-4f8e-80fa-4b1b98a260a2.png)
+
+![EditorVersion_selection](https://user-images.githubusercontent.com/103567242/163705634-4dbf8866-782c-4e4f-ad4c-e1e08fe48898.png)
+
+
+
+If you are working with a different OS than Windows, a warning will appear telling you "Unsupported Build Target", just press the button saying "Switch Target", and Unity will do the rest for you.
+
+![EditorVersion_unsupportedBuildTarget](https://user-images.githubusercontent.com/103567242/163705638-4aecfb21-c5eb-4218-91b0-ed6663a437c6.png)
