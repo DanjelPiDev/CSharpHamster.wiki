@@ -1,6 +1,6 @@
-# Alle wichtigen Settings
+# Important starter settings
 
-## Scripting Editor Einstellen
+## Set up your Scripting Editor
 
 In the Unity-Editor go to the menu bar at the top of the Engine and select:
 
