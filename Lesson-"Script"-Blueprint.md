@@ -1,4 +1,4 @@
-# Aufgaben "Script" Blueprint
+# Lesson "Script" Blueprint
 
 Alle Aufgaben Scripts sollten gleich aufgebaut sein:
 
