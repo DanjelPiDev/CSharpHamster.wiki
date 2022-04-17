@@ -8,7 +8,7 @@ In this course, we are going to work with three windows, which are part of the e
  
 ![UnityEditor](https://user-images.githubusercontent.com/103567242/163669249-fe1c361b-f331-4ce1-b3c6-0ccead9de9f7.png)
  
-The Hierarchy and Project Window should already be open from the beginning.
+The Hierarchy and Project Window should already open from the beginning.
  
 ## Hierarchy
 The Hierarchy is located on the left-hand side of the Unity Engine.
