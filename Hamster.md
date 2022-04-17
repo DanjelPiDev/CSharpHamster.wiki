@@ -1,10 +1,5 @@
 # Hamster
 
-<img src="https://user-images.githubusercontent.com/103567242/163191719-2c2a9d08-e639-45e3-ba6f-c75ee8837e02.png" width="100">
-<img src="https://user-images.githubusercontent.com/103567242/163191722-e1480e2e-51b4-497e-aaf6-505bb20a215d.png" width="100">
-<img src="https://user-images.githubusercontent.com/103567242/163191725-37ec2d92-adc2-470d-8005-8ca0b5014922.png" width="100">
-<img src="https://user-images.githubusercontent.com/103567242/163191726-1c5dfdf3-78d0-417f-a0ad-8b24d7597156.png" width="100">
-
 Hier findest Du eine Übersicht über alle vorhandenen Methoden die der Hamster besitzt.
 
 ***
