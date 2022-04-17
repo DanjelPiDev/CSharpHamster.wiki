@@ -1,6 +1,6 @@
 # C#-Hamster 
 
-# Table of contents
+## Table of contents
 
 - [[Installation]]
 - [[Unity Engine and the C# Hamster]]
