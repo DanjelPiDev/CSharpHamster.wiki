@@ -50,7 +50,7 @@ public class Lesson1 : MonoBehaviour
 
     private void Update()
     {
-        // Aktualisiere die gameSpeed
+        // Refresh the gamespeed each frame
         wait = new WaitForSeconds(HamsterGameManager.hamsterGameSpeed);
     }
     #endregion
