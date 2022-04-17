@@ -29,39 +29,39 @@ The item has to be in the inventory, otherwise, an error will be thrown, and the
 ### Action Methods
 | Method        | Description|
 | ------------- |:-------------|
-| DisplayName(bool b)| Bestimme ob der Name des Hamsters auf dem Feld angezeigt werden soll. (Über dem Kopf des Hamsters) |
-| DisplayHealth(bool b)| Bestimme ob die Lebensanzeige des Hamsters auf dem Feld angezeigt werden soll (Über dem Kopf und unter dem Namen des Hamsters)|
-| DamageHamster(int amount = 1)| Füge dem Hamster Schaden zu (Default amount = 1). |
-| HealHamster(int amount = 1)| Heile den Hamster (Default amount = 1) |
-| DamageEndurance(int amount = 1)| Füge der Ausdauer des Hamsters Schaden zu (Default amount = 1) |
-| HealEndurance(int amount = 1)| Heile die Ausdauer des Hamsters (Default amount = 1) |
-| DisplayInventory()| Schalte das Inventar An/Aus (Hängt vom derzeitigen Zustand ab) |
-| Trade()| Starte einen Handel mit einem anderen Hamster, der sich vor diesem Hamster befindet.|
-| Talk()| Starte eine Konversation mti einem anderen Hamster, der sich vor diesem Hamster befindet. |
-| Move()| Bewege den Hamster in Blickrichtung nach vorne (Default bewegt sich der Hamster um einen Block weiter) |
-| TurnLeft()| Drehe den Hamster gegen den Uhrzeigersinn (nach links; Norden -> Westen -> Süden -> Osten)  |
-| PickUpGrain()| Hebe ein Korn auf, der Hamster muss darauf stehen. |
-| DropGrain()| Lege ein Korn auf das Feldm, auf dem dieser Hamster steht. |
+| DisplayName(bool b)| Decide, if the name of the hamster should be displayed in-game (Above the hamsters' head). |
+| DisplayHealth(bool b)| Decide, if the health should be displayed in-game (Above the hamsters' heads, and under the hamsters' names).|
+| DamageHamster(int amount = 1)| Deal a specific amount of damage to the hamsters' health (Default 1). |
+| HealHamster(int amount = 1)| Heal a specific amount to the hamsters' health (Default 1) |
+| DamageEndurance(int amount = 1)| Deal a specific amount of damage to the hamsters' endurance (Default 1). |
+| HealEndurance(int amount = 1)|Heal a specific amount to the hamsters' endurance (Default 1) |
+| DisplayInventory()| Display the inventory on/off (Depending on the current state). |
+| Trade()| Start trading with a hamster, standing in front of this hamster.|
+| Talk()| Start a conversation with a hamster, standing in front of this hamster. |
+| Move()| Move the hamster one tile further in looking direction of this hamster. |
+| TurnLeft()| Hamster rotates to the left, anti-clockwise (North-> West -> South-> East)  |
+| PickUpGrain()| Pick up a grain. |
+| DropGrain()| Drop a grain. |
 ***
 ### Getter Methoden
 | Method        | Description|
 | ------------- |:-------------|
-| bool FrontIsClear()| return true wenn Weg frei ist, andernfalls false|
-| bool IsOnGrain()| return true wenn der Hamster sich auf einem Korn befindet, andernfalls false |
-| int GetGrainCount()| return Anzahl der Körner, die der Hamster besitzt. |
-| Vector2Int GetHamsterPosition()| return Vector2Int, erhalte die aktuelle Position des Hamsters |
+| bool FrontIsClear()| return ```true``` if the front is clear (No hamster nor wall nor water)|
+| bool IsOnGrain()| return ```true``` if this hamsters stands on a tile which has a grain. |
+| int GetGrainCount()| return the amount of grains, the hamster owns. |
+| Vector2 GetHamsterPosition()| return Vector2, get the current location of this hamster. |
 ***
 ### Setter Methoden
 | Method        | Description|
 | ------------- |:-------------|
-| SetName(string name)| Setze den Namen des Hamsters. |
-| SetX(int x)| Setze die aktuelle x-Koordinate des Hamsters. |
-| SetColumn(int x)| Setze die aktuelle x-Koordinate des Hamsters. |
-| SetY(int y)| Setze die aktuelle y-Koordinate des Hamsters |
-| SetRow(int y)| Setze die akutelle y-Koordinate des Hamsters.|
-| SetPosition(int x, int y)| Setze die aktuelle Position des Hamsters.|
-| SetColor(Hamster.HamsterColor)| Verändere die Fellfarbe des Hamsters |
-| SetGrainCount(int amount)| Verändere die Anzahl der Körner, die der Hamster besitzt. |
-| SetPlayerControls(bool playerControl, bool cameraSnap = false)| Aktiviere / Deaktiviere die Spielerkontrolle (Spieler kann Bewegungen etc. steuern). kameraSnap is default = false, wenn true, dann verfolgt die Kamera den Spieler (Bei multiplayer unerwünscht).|
-| SetEquipmentEffects(bool b)| Aktiviere / Deaktiviere die Effekte der Items. |
-| SetEnduranceConsumption(bool b)| Aktiviere / Deaktiviere den Ausdauerverbrauch. |
+| SetName(string name)| Set the in-game name of this hamster. |
+| SetX(int x)| Set the x-Coordinate for this Hamsters. |
+| SetColumn(int x)| Set the x-Coordinate for this Hamsters. |
+| SetY(int y)| Set the y-Coordinate for this Hamsters. |
+| SetRow(int y)| Set the y-Coordinate for this Hamsters.|
+| SetPosition(int x, int y)| Set the position of this hamster.|
+| SetColor(Hamster.HamsterColor)| Change the coat color of this hamsters |
+| SetGrainCount(int amount)| Change the current grain count, which the hamster owns. |
+| SetPlayerControls(bool playerControl, bool cameraSnap = false)| Activate/Deactivate player controls (Player can move around by pressing buttons). kameraSnap is default = false, if true, main camera is going to follow the hamster (Not compatible with multiplayer).|
+| SetEquipmentEffects(bool b)| Activate/Deactivate the item effects. |
+| SetEnduranceConsumption(bool b)| Activate/Deactivate the endurance consumption. |
