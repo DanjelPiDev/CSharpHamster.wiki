@@ -21,8 +21,8 @@ The default name for a newly created item is "new Item", change this name to wha
 To note:
 * Every Id is unique, keep this in mind if you want to change it.
 
-Erläuterung zu den einzelnen Punkten:
-| Name        | Datentyp           | Beschreibung  |
+Explanation of the properties:
+| Name        | Datatype           | Description  |
 | ------------- |:-------------:| :-----:|
 | **Id**      | int | Unique for each Item. |
 | **Name**      | string      |   This name is going to appear in-game. If you want to place this item in the world (Via the "Tile Palette"), you have to name the Tile like this string. |
