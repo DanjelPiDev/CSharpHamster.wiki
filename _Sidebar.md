@@ -1,6 +1,6 @@
 - [[Home]]
 - [[Installation]]
-- [[Die Unity-Engine und der C# Hamster]]
+- [[Unity Engine and the C# Hamster]]
   - [[Unity-Engine]]
     - [[Settings]]
     - [[Tools]]
