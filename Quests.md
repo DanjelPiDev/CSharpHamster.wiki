@@ -4,8 +4,16 @@ More topics about Quests:
 - [[Conditions]]
 - [[Quest Events]]
 ***
-Um eine neue Quest zu erstellen, mache eine rechte Maustaste in Unity im Projekt Ordner (Standard Ordner für Quests: Asstes/Objects/Quests/"QuestName"/)
-* Rechte Maustaste --> Create --> HamsterGame --> Quest --> Quest
+To create a new quest, simply perform a right mouse button click in the project view in Unity-Engine. The default folder for all items is: 
+
+```
+Asstes/Objects/Quests/[Quest_name_folder]/...
+```
+
+In the menu go to:
+
+* Right Mouse button --> Create --> HamsterGame --> Quest --> Quest
+
 
 Nachdem Du die Datei erstellt hast, kannst du ihr noch einen Namen geben, default name ist "new Quest". Klicke anschließend auf die neu erstellte Datei. Du solltest nun im Inspector sowas sehen:
 
