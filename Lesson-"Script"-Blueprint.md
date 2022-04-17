@@ -7,7 +7,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class Aufgabe1 : MonoBehaviour
+public class Lesson1 : MonoBehaviour
 {
     #region Variablen defintion
     public ItemCollection itemCollection;
