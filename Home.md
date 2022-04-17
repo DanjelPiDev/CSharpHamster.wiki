@@ -1,8 +1,8 @@
 # C#-Hamster 
 
-# Verzeichnis
+# Table of contents
 
-- [[Installation von Unity]]
+- [[Installation]]
 - [[Die Unity-Engine und der C# Hamster]]
   - [[Unity-Engine]]
     - [[Settings]]
