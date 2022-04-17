@@ -5,7 +5,7 @@
 
 # PlayerControls
 ***
-Weitere Themen zu PlayerControls:
+More topics about PlayerControls:
 - [[Multiplayer (Lokal)]]
 ***
 
