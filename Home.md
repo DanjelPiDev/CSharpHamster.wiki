@@ -1,4 +1,4 @@
-# GDC C#-Hamster 
+# C#-Hamster 
 
 # Verzeichnis
 
