@@ -43,7 +43,7 @@ The item has to be in the inventory, otherwise, an error will be thrown, and the
 | PickUpGrain()| Pick up a grain. |
 | DropGrain()| Drop a grain. |
 ***
-### Getter Methoden
+### Getter Methods
 | Method        | Description|
 | ------------- |:-------------|
 | bool FrontIsClear()| return ```true``` if the front is clear (No hamster nor wall nor water)|
@@ -51,7 +51,7 @@ The item has to be in the inventory, otherwise, an error will be thrown, and the
 | int GetGrainCount()| return the amount of grains, the hamster owns. |
 | Vector2 GetHamsterPosition()| return Vector2, get the current location of this hamster. |
 ***
-### Setter Methoden
+### Setter Methods
 | Method        | Description|
 | ------------- |:-------------|
 | SetName(string name)| Set the in-game name of this hamster. |
