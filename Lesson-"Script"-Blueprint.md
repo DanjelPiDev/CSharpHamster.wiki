@@ -14,15 +14,15 @@ public class Lesson1 : MonoBehaviour
     private WaitForSeconds wait;
     #endregion
 
-    /* Dein Code startet hier ... */
+    /* Your code starts here ... */
 
-    /* Dein Code endet hier ... */
+    /* Your code ends here ... */
 
     private void HamsterEigenschaften()
     {
-        /* Dein Code startet hier ... */
+        /* Your code starts here ... */
 
-        /* Dein Code endet hier ... */
+        /* Your code ends here ... */
     }
 
     private IEnumerator HamsterBewegung()
@@ -36,9 +36,9 @@ public class Lesson1 : MonoBehaviour
         yield return wait;
         #endregion
 
-        /* Dein Code startet hier ... */
+        /* Your code starts here ... */
 
-        /* Dein Code endet hier ... */
+        /* Your code ends here ... */
     }
 
 
