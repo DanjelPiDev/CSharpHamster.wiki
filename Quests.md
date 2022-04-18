@@ -23,20 +23,18 @@ Explanation of the properties:
 | Name        | Datatype           | Description |
 | ------------- |:-------------:| :-----:|
 | **QuestName**      | string | Name of the Quest. |
-| **QuestDescription**      | string | Description of the quest gets displayed in questlog (Questlog not implemented yet). |
-| **StageDescription**      | string | Description of the current queststage, gets displayed in the questlog (Main Screen). |
+| **QuestDescription**      | string | Description of the quest gets displayed in quest log (Quest log not implemented yet). |
+| **StageDescription**      | string | Description of the current quest stage gets displayed in the quest log (Main Screen). |
 | **Condition**      | Condition | What conditions does this quest has? |
-| **QuestDone**      | bool | If the conditions are fullfilled. |
-| **QuestFailed**      | bool| If it is no longer possible to fullfill the condition. |
+| **QuestDone**      | bool | If the conditions are fulfilled. |
+| **QuestFailed**      | bool| If it is no longer possible to fulfill the condition. |
 
-Eine Quest funktioniert natürlich nicht ohne eine Abbruchbedingung, weiteres zu den Bedingungen im Kapitel [Conditions](Conditions).
+A quest isn't working without a termination condition, go to chapter [Conditions](Conditions) for more information.
 
-Nachdem Du alles eingestellt hast, musst Du das Item noch in den Manager einfügen, klicke dazu in der Level Hierarchie (Links) einmal auf das GameObject "Manager".
+After you set up everything important for that quest, you have to add the quest to the "Quest Collection". To do so, select the "Manager" game object in the hierarchy, then on the inspector (Right-hand side) search for the "Quest Collection" component. 
 
 ![Inspector_Manager](https://user-images.githubusercontent.com/103567242/163173331-612f348c-917a-403f-af0b-900e223f7eb3.png)
 
-Auf der rechten Seite müsstest Du dann runterscrollen, bis Du die Komponente "Quest Collection" findest.
+Click the "+" sign to add a quest. After that, you don't have to do any more actions.
 
-![Inspector_QuestCollection](https://user-images.githubusercontent.com/103567242/163186191-ea9fc8e3-f9e2-46a6-8558-eabc8cc34aad.png)
-
-Klicke hier auf das "+" zeichen und füge deine Quests hinzu. Du musst anschließend nichts mehr machen, bei Spielstart werden die Infos automatisch ausgelesen.
+![questCollection](https://user-images.githubusercontent.com/103567242/163773662-d2962da2-94d7-439f-b53e-868f1932fa38.png)
