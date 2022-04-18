@@ -10,6 +10,7 @@
   - [[Quests]]
     - [[Conditions]]
     - [[Quest Events]]
+  - [[Dialogue]]
   - [[HamsterGameManager]]
   - [[PlayerControls]]
     - [[Multiplayer (Lokal)]]
