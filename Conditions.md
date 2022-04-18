@@ -1,9 +1,17 @@
 # Conditions
 
-Um eine neue Condition zu erstellen, mache eine rechte Maustaste in Unity im Projekt Ordner (Standard Ordner für Conditions: Asstes/Objects/Quests/"QuestName"/Conditions/)
-* Rechte Maustaste --> Create --> HamsterGame --> Quest --> Condition
+To create a new condition, simply perform a right mouse button click in the project view in Unity-Engine. The default folder for all conditions is: 
 
-Nachdem Du die Datei erstellt hast, kannst du ihr noch einen Namen geben, default name ist "new Condition". Klicke anschließend auf die neu erstellte Datei. Du solltest nun im Inspector sowas sehen:
+```
+Asstes/Objects/Quests/[Quest_name_folder]/Conditions/...
+```
+
+In the menu go to:
+
+* Right Mouse button --> Create --> HamsterGame --> Quest --> Condition
+
+
+The default name for a newly created item is "new Condition", change this name to whatever name you want. Subsequently, click on the newly created condition file, as a result, the inspector should look like this:
 
 ![Inspector_Condition](https://user-images.githubusercontent.com/103567242/163184078-a7641210-fce0-4413-8e94-eeb3627ef9c3.png)
 
