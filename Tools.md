@@ -36,4 +36,10 @@ E.g., If you want to draw an additional/new floor in the world, you should selec
  
 ![TilePalette_Tilemap](https://user-images.githubusercontent.com/103567242/163669164-b898957b-c331-4f81-a454-c3a60fe00a19.png)
  
-The same also applies to “Items” and “Walls”.
+***
+#### How to draw what tile:
+
+* Wall: Select "Floor" as "Activ Tilemap" and "Wall" left of "Edit". (Only the wall texture)
+* Floor: Select "Floor" as "Activ Tilemap" and "Floor" left of "Edit".
+* Items: Select "Items" as "Activ Tilemap" and "Items" left of "Edit".
+* Lights: Select "Light" as "Activ Tilemap" and "Wall" left of "Edit". (Not the wall texture)
