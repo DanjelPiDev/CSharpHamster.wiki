@@ -29,7 +29,7 @@ After you added an event, the window should look like this:
 ![Inspector_AddEvent](https://user-images.githubusercontent.com/103567242/163214699-404b60bb-981b-4ccf-a3f1-0b81111e4d89.png)
 
 Next to "None (Object)", you have to press the small circle. Select the Prefab "QuestEvents".
-For function, you have to select the method which should be executed on this event. After you selected a method, there should appear a field that says "None (Quest)". In there, you have to insert the item itself again (File).
+For function, you have to select the method which should be executed on this event. After you selected a method, there should appear a field that says "None (Quest)". In there, you have to insert the quest itself again (File).
 
 ***
 ### OnAddGrain()
