@@ -12,6 +12,7 @@ public class Lesson1 : MonoBehaviour
     #region Variables defintion
     public ItemCollection itemCollection;
     private WaitForSeconds wait;
+    private float gameSpeed = 1;
     #endregion
 
     /* Your code starts here ... */
@@ -45,13 +46,18 @@ public class Lesson1 : MonoBehaviour
     #region Methods
     private void Start()
     {
+        gameSpeed = HamsterGameManager.hamsterGameSpeed;
         base.StartCoroutine(HamsterBewegung());
     }
 
     private void Update()
     {
         // Refresh the gamespeed each frame
-        wait = new WaitForSeconds(HamsterGameManager.hamsterGameSpeed);
+        if (gameSpeed != HamsterGameManager.hamsterGameSpeed)
+        {
+            gameSpeed = HamsterGameManager.hamsterGameSpeed;
+            wait = new WaitForSeconds(gameSpeed);
+        }
     }
     #endregion
 }
