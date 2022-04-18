@@ -52,7 +52,7 @@ public class Lesson1 : MonoBehaviour
 
     private void Update()
     {
-        // Refresh the gamespeed each frame
+        // Refresh the gamespeed if changed during runtime
         if (gameSpeed != HamsterGameManager.hamsterGameSpeed)
         {
             gameSpeed = HamsterGameManager.hamsterGameSpeed;
