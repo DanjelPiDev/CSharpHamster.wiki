@@ -57,4 +57,4 @@ public class Lesson1 : MonoBehaviour
 }
 ```
 
-Die Bereiche mit ```/* Dein Code startet hier ... */``` und ```/* Dein Code endet hier ... */``` sind die Bereiche, indenen die Teilnehmer*innen später ihre Lösungen schreiben sollten.
+The areas ```/* Your Code starts here ... */``` and ```/* YourCode ends here ... */``` are specifically for the participants, where they should write down their solutions.
