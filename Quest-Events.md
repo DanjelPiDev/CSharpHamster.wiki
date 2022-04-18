@@ -1,8 +1,8 @@
 # Quest Events
 
-Quest Events können im Script "QuestEvents" hinzugefügt werden.
+You can add new quest events in the script "QuestEvents".
 
-Beispiel:
+Example:
 
 ```csharp
 public void NewQuestEvent(Quest quest)
@@ -11,19 +11,19 @@ public void NewQuestEvent(Quest quest)
 }
 ```
 
-Die Quest Events befinden sich im GameObject "QuestEvents":
+The quest events are located in the "QuestEvents" game object:
 
 ![Hierarchie_QuestEvents](https://user-images.githubusercontent.com/103567242/163219294-41ff43ee-6e8c-496a-a7ef-124707b947d6.png)
 
 
 ***
-## Quest Event zu einer Quest hinzufügen
+## Add a Quest Event to a Quest
 
-Klicke auf eine Quest, anschließend musst Du dich entscheiden wann ein Event ausgelöst werden soll (Siehe in [Conditions](Conditions)):
+Click onto the quest file, after that, you have to decide when a specific event should be triggered (See [Conditions](Conditions)):
 
 ![Inspector_QuestEvents](https://user-images.githubusercontent.com/103567242/163219658-704666ea-0c27-4223-ab4b-060c819bb8be.png)
 
-
+Press the "+" sign to add a new event
 Klicke hierzu auf das '+' Zeichen um ein Event hinzuzufügen und auf das '-' um das ausgewählte Event zu entfernen.
 Nachdem du ein Event hinzugefügt hast müsste das bei dir ungefähr wie folgt aussehen:
 
