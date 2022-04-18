@@ -15,20 +15,20 @@ The default name for a newly created item is "new Condition", change this name t
 
 ![Inspector_Condition](https://user-images.githubusercontent.com/103567242/163184078-a7641210-fce0-4413-8e94-eeb3627ef9c3.png)
 
-Erläuterung zu den einzelnen Punkten:
-| Name        | Datentyp           | Beschreibung  |
+Explanation of the properties:
+| Name        | Datatype           | Description |
 | ------------- |:-------------:| :-----:|
-| **PickUpAllGrains**      | bool| Sollen alle Körner aufgehoben werden? |
-| **NeedSpecificAmountOfGrains**      | bool | Soll eine bestimmte Anzahl an Körner auf jedem Feld liegen? |
-| **SpecificAmountOfGrains**      | int | Wieviele Körner sollen jeweils auf einem Feld sein? |
-| **HasLimitedEndurance**      | bool | Sollen die Hamster nur eine bestimmte Anzahl von Ausdauer besitzen? |
-| **MaxEndurancePoints**      | int | Was ist die maximale Anzahl der Ausdauerpunkte? |
-| **DisplayEndurance**      | bool | Sollen die Ausdauerpunkte ingame dargestellt werden? |
-| **FindExit**      | bool | Soll ein Hamster ein gewisses Feld erreichen? |
-| **NeedToFindExit**      | bool | Klicken um die Referenzierung freizuschalten und um den Exit Trigger zuweisen zu können. |
-| **ExitTransform**      | Transform | Der Transform des Exit Triggers |
-| **OnAddGrain()**      | UnityEvent | Was soll beim aufheben eines Korns passieren? |
-| **OnRemoveGrain()**      | UnityEvent | Was soll beim ablegen eines Korns passieren? |
-| **OnMove()**      | UnityEvent | Was soll bei einer Bewegung passieren? |
+| **PickUpAllGrains**      | bool| The hamsters' have to pick up all grains. |
+| **NeedSpecificAmountOfGrains**      | bool | Should there be a specific amount of grains on each tile? |
+| **SpecificAmountOfGrains**      | int | Define the specific amount of grains (bool above). |
+| **HasLimitedEndurance**      | bool | Should the hamsters' have a limited amount of steps (endurance points)? |
+| **MaxEndurancePoints**      | int | Define the max endurance points the hamsters' have. |
+| **DisplayEndurance**      | bool | Display the endurance points in-game? |
+| **FindExit**      | bool | Hamsters' needs to reach a specific tile? |
+| **NeedToFindExit**      | bool | ```true``` => Be able to assign the "ExitTransform" |
+| **ExitTransform**      | Transform | Assign the "exit trigger transform" to it. |
+| **OnAddGrain()**      | UnityEvent | What should happen if a hamster received one or more grains? |
+| **OnRemoveGrain()**      | UnityEvent | What should happen, if a hamster drops one or more grains? |
+| **OnMove()**      | UnityEvent | What should happen if a hamster moves? |
 
-Nachdem Du alles nach deinen wünschen eingestellt hast, kannst du die Condition der Quest zuweisen, wie im Kapitel [Quests](Quests) beschrieben.
+After you set up everything you wanted, you have to add the condition to the correct quest, see [Quests](Quests) chapter.
