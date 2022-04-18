@@ -23,26 +23,25 @@ Click onto the quest file, after that, you have to decide when a specific event 
 
 ![Inspector_QuestEvents](https://user-images.githubusercontent.com/103567242/163219658-704666ea-0c27-4223-ab4b-060c819bb8be.png)
 
-Press the "+" sign to add a new event
-Klicke hierzu auf das '+' Zeichen um ein Event hinzuzufügen und auf das '-' um das ausgewählte Event zu entfernen.
-Nachdem du ein Event hinzugefügt hast müsste das bei dir ungefähr wie folgt aussehen:
+Simply, click on the "+" sign to add a new event, and the "-" sign to remove the currently selected event from the list.
+After you added an event, the window should look like this:
 
 ![Inspector_AddEvent](https://user-images.githubusercontent.com/103567242/163214699-404b60bb-981b-4ccf-a3f1-0b81111e4d89.png)
 
-Neben "None (Object)", musst du noch diesen Kreis anklicken. Hier wählst du dann das Prefab "QuestEvents" aus.
-Als Function dann die Methode die ausgeführt werden soll, es wird dann ein "None (Quest)" dargestellt. Dort muss die Quest selber nochmal rein tun.
+Next to "None (Object)", you have to press the small circle. Select the Prefab "QuestEvents".
+For function, you have to select the method which should be executed on this event. After you selected a method, there should appear a field that says "None (Quest)". In there, you have to insert the item itself again (File).
 
 ***
 ### OnAddGrain()
 
-Führe das Event aus, sobald ein Hamster ein Korn aufgehoben hat.
+Execute this event, if the hamster picks up one or more grains.
 
 ***
 ### OnRemoveGrain()
 
-Führe das Event aus, sobald ein Hamster ein Korn abgelegt.
+Execute this event, if the hamster drops one or more grains.
 
 ***
 ### OnMove()
 
-Führe das Event aus, sobald der Hamster sich bewegt.
+Execute this event, if the hamster moved.
