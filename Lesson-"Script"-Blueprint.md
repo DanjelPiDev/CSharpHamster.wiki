@@ -19,20 +19,20 @@ public class Lesson1 : MonoBehaviour
 
     /* Your code ends here ... */
 
-    private void HamsterEigenschaften()
+    private void HamsterProperties()
     {
         /* Your code starts here ... */
 
         /* Your code ends here ... */
     }
 
-    private IEnumerator HamsterBewegung()
+    private IEnumerator HamsterMovement()
     {
         #region Variables defintion
         wait = new WaitForSeconds(HamsterGameManager.hamsterGameSpeed);
         yield return new WaitForSeconds(1.5f);
 
-        HamsterEigenschaften();
+        HamsterProperties();
         Territory.GetInstance().UpdateHamsterPosition();
         yield return wait;
         #endregion
@@ -47,7 +47,7 @@ public class Lesson1 : MonoBehaviour
     private void Start()
     {
         gameSpeed = HamsterGameManager.hamsterGameSpeed;
-        base.StartCoroutine(HamsterBewegung());
+        base.StartCoroutine(HamsterMovement());
     }
 
     private void Update()
